@@ -1,0 +1,16 @@
+<front>
+// ======= Mui ========
+@mui/material
+// ======= mui 스타일링에 필요한 의존성
+@emotion/react 
+@emotion/styled
+// ====== Axios ======
+Axios
+// ====== Chart ======
+recharts
+<back>
+// ======= MySQL ======
+mysql2 -- Mysql 
+nodemon -- 소스변경후 재시작을 안해도되게 해주는 편의성 개발도구
+cors -- 포트가 달라도 서버에 접근할 수 있게함
+express -- node.js에서 서버를 쉽게 만들수 있게 해줌
